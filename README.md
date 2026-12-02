@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Fize Medical provides medical data integration solutions, offering APIs that enable healthcare providers and developers to access patient records, appointment scheduling, and clinical analytics. The company focuses on secure, compliant data exchange to improve care coordination and operational efficiency across medical institutions.
+FIZE Medical offers the first platform technology to remotely monitor and manage patients with an indwelling Foley catheter. Their real‑time urine output monitoring solution provides clinicians with continuous data, alerts for abnormal trends, and analytics to improve patient safety and reduce catheter‑associated complications. The company focuses on integrating hardware sensors with cloud‑based dashboards, supporting hospitals and home‑care settings worldwide.
 
-**Areas:** Company · Medical · Data Integration · Healthcare · APIs
+**Areas:** Healthcare · Medical Devices · Remote Monitoring · Patient Safety · Cloud Analytics
 
 ## Fize Medical on APIs.io
 
@@ -86,7 +86,7 @@ Authentication, trust centre, and vulnerability disclosure.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://fizemedical.com)
+- [Website](https://fizemedical.com/)
 - [Terms of service](https://fizemedical.com/terms-of-use-2/)
 - [Privacy policy](https://fizemedical.com/privacy-policy/)
 
@@ -103,14 +103,14 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Developer ergonomics | 0.0 |
 | Access clarity | 17.0 |
 
-**Agent readiness 0.0** — human-only
+**Agent readiness 3.0** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | — |
+| MCP Server | documented (partial credit) |
 | Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | — |
